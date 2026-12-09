@@ -18,7 +18,7 @@ PROJECT_RULES.md §4의 '파일 지도'를 본다.
 '현재 위치'는 덮어쓴다. 지난 경과를 여기에 쌓지 않는다(연혁은 git log).
 - 갱신: 2026-12-10
 - 현재 단계: 준비
-- 다음 행동: 프로젝트를 ~/projects/로 옮긴다(D-022). 새 위치의 첫 세션에서는 (1) `/memory`로 전역 설정과 CLAUDE.local.md의 LOOP 불러오기가 되는지 확인하고, (2) README·라이선스(Q-001)를 정해 바로 첫 push를 한 뒤(D-026), (3) intents/00-holosapiens.md 인터뷰를 시작한다.
+- 다음 행동: intents/00-holosapiens.md 인터뷰를 시작한다(PROJECT_RULES §3 절차). 사용자가 승인한 초안을 커밋하면 끝난다. (LOOP 불러오기 확인과 첫 push는 끝남)
 - 차단 요인: 없음
 - 재개 시 읽을 것: 없음 (이 '다음 행동'만 따른다). 인터뷰를 시작할 때 PROJECT_RULES.md §3
 
@@ -30,12 +30,12 @@ PROJECT_RULES.md §4의 '파일 지도'를 본다.
 | 준비 | 프로젝트 준비 | 진행중 | STATUS, CLAUDE, PROJECT_RULES, docs/DECISIONS, LEARNINGS, intents/_TEMPLATE | | |
 | 00 | intent 작성 (프로젝트 전용, D-004) | 미완료 | intents/*.md | | PROJECT_RULES §3 |
 | 01 | 명세 분석 | 미완료 | output/requirements.md | | 입력: intents/, 가볍게 (D-025) |
-| 02 | 전체 설계 | 미완료 | output/DESIGN.md | | M1~M5 전체, 상세도 등급 (D-024) |
+| 02 | 전체 설계 | 미완료 | output/DESIGN.md | | M1~M5 전체, 상세도 등급 (D-024). 실제 데이터 폴더 이름을 정하면 .gitignore와 읽기 차단 규칙에 추가 (D-029) |
 
 ## 미해결 질문
 | ID | 질문 | 막히는 것 |
 |---|---|---|
-| Q-001 | 공개 레포의 라이선스(코드, 캐릭터 모델·이미지)를 무엇으로 할까? | 첫 push 전 |
+| - | 없음 | |
 
 ## 결정
 결정은 `docs/DECISIONS.md`에 적는다.
