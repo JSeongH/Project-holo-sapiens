@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 개인 하네스 불러오기 (PROJECT_RULES §4)
+CLAUDE.local.md
