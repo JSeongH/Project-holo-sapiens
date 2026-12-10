@@ -2,15 +2,20 @@
 
 ## 프로필
 - 프로젝트: HoloSapiens (홀로그램 AI 컴패니언)
-- my-skills 버전: v0.6
+- my-skills 버전: v0.7 (준비·00 단계의 M1 intent까지는 v0.6으로 진행, D-032)
 - 규모: L (마일스톤 M0~M5, 여러 달)
 - 완료 기준: M4 홀로그램 시연. M5는 그 뒤의 확장 (원본: intents/00-holosapiens.md §7)
+- 우선 목표: 학습 (원본: intents/00 §4)
+- 마감: 없음
+- 가용 시간: 주 5시간 이하. API 예산은 월 5만 원 이하 (원본: intents/00 §5)
+- 유형: 01에서 정함
 - 인원: 개인
 - 외부 영향: 있음 → modules/external-actions.md 적용 (배포, 메시지 전송, 스마트홈 제어가 생기는 단계부터)
 - 비밀정보: 있음 → modules/secrets.md 적용 (LLM·검색 API 키)
-- 레포: 공개 (D-014, 2026-12-10 GitHub 공개 전환. 원격에는 아직 README와 .gitignore만 있음)
+- 레포: 공개 (D-014)
 - 질문 정책: 자주 확인 (D-006)
 - 명세 원본: 없음 → `intents/`로 직접 작성 (D-003). 참고 자료: `docs/vision.md`
+- 팀 제출물: 없음
 
 ## 문서 지도
 PROJECT_RULES.md §4의 '파일 지도'를 본다.
@@ -24,14 +29,14 @@ PROJECT_RULES.md §4의 '파일 지도'를 본다.
 - 재개 시 읽을 것: 없음 (이 '다음 행동'만 따른다). 인터뷰를 시작할 때 PROJECT_RULES.md §3
 
 ## 단계 현황
-02 설계가 끝나면 03 이후 단계를 설계서(output/DESIGN.md)의 단계로 채운다.
+02 설계가 끝나면 03 이후 단계를 설계서(output/DESIGN.md)의 단계로 채운다. 예상은 02에서, 실제는 단계를 마칠 때 적는다(시간 단위).
 
-| 단계 | 이름 | 상태 | 산출물 | 완료 커밋 | 메모 |
-|---|---|---|---|---|---|
-| 준비 | 프로젝트 준비 | 완료 | STATUS, CLAUDE, PROJECT_RULES, docs/DECISIONS, LEARNINGS, intents/_TEMPLATE | 8765bfc | |
-| 00 | intent 작성 (프로젝트 전용, D-004) | 진행중 | intents/*.md | | PROJECT_RULES §3. 승인: 00, M0, M1 |
-| 01 | 명세 분석 | 미완료 | output/requirements.md | | 입력: intents/, 가볍게 (D-025) |
-| 02 | 전체 설계 | 미완료 | output/DESIGN.md | | M0~M5 전체, 상세도 등급 (D-024·D-030). 실제 데이터 폴더 이름을 정하면 .gitignore와 읽기 차단 규칙에 추가 (D-029) |
+| 단계 | 이름 | 상태 | 산출물 | 예상/실제 | 완료 커밋 | 메모 |
+|---|---|---|---|---|---|---|
+| 준비 | 프로젝트 준비 | 완료 | STATUS, CLAUDE, PROJECT_RULES, docs/DECISIONS, LEARNINGS, intents/_TEMPLATE | | 8765bfc | |
+| 00 | intent 작성 (프로젝트 전용, D-004) | 진행중 | intents/*.md | | | PROJECT_RULES §3. 승인: 00, M0, M1 |
+| 01 | 명세 분석 | 미완료 | output/requirements.md | | | 입력: intents/, 가볍게 (D-025). v0.7에서 더하는 것: 사전 조사·유형 제안·구분 열·5줄 요약 (D-032, PROJECT_RULES §3) |
+| 02 | 전체 설계 | 미완료 | output/DESIGN.md | | | M0~M5 전체, 상세도 등급 (D-024·D-030). §6 시간 규칙은 쓰지 않음, design-web 일부 + WebSocket 칸 (D-032, PROJECT_RULES §3). 실제 데이터 폴더 이름을 정하면 .gitignore와 읽기 차단 규칙에 추가 (D-029) |
 
 ## 미해결 질문
 | ID | 질문 | 막히는 것 |
