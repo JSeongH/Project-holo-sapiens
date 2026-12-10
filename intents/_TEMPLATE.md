@@ -1,4 +1,4 @@
-# intent — <이름> (<00 또는 M1~M5>)
+# intent — <이름> (<00 또는 M0~M5>)
 
 - 상태: 초안 / 승인(YYYY-MM-DD)
 - 출처: 사용자 인터뷰 YYYY-MM-DD (참고: docs/vision.md §…)

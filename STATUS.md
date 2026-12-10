@@ -18,7 +18,7 @@ PROJECT_RULES.md §4의 '파일 지도'를 본다.
 '현재 위치'는 덮어쓴다. 지난 경과를 여기에 쌓지 않는다(연혁은 git log).
 - 갱신: 2026-12-10
 - 현재 단계: 00 intent 작성
-- 다음 행동: intents/M1-text-assistant.md 인터뷰를 시작한다(PROJECT_RULES §3 절차). 00에서 넘긴 '기억 보기·지우기', 'API 비용 기록(P-002)', '깊게 배울 기술 배정(P-001)'을 포함한다. 사용자가 승인한 초안을 커밋하면 끝난다.
+- 다음 행동: intents/M0-backend-basics.md 인터뷰를 시작한다(PROJECT_RULES §3 절차, D-030). 꼭 물을 것: M0 연습용 서비스가 M1 두뇌 서버의 바탕이 되는지(그렇다면 공개 배포와 '본체는 집 안에서만'이 부딪침), M0과 M2의 비동기·스트리밍 학습이 겹치는 것(P-001 배정). 사용자가 승인한 초안을 커밋하면 끝난다. 그다음 M1 인터뷰에서 00이 넘긴 '기억 보기·지우기', 'API 비용 기록(P-002)', '깊게 배울 기술 배정(P-001)'을 다룬다.
 - 차단 요인: 없음
 - 재개 시 읽을 것: 없음 (이 '다음 행동'만 따른다). 인터뷰를 시작할 때 PROJECT_RULES.md §3
 
@@ -30,7 +30,7 @@ PROJECT_RULES.md §4의 '파일 지도'를 본다.
 | 준비 | 프로젝트 준비 | 완료 | STATUS, CLAUDE, PROJECT_RULES, docs/DECISIONS, LEARNINGS, intents/_TEMPLATE | 8765bfc | |
 | 00 | intent 작성 (프로젝트 전용, D-004) | 진행중 | intents/*.md | | PROJECT_RULES §3. 승인: 00 |
 | 01 | 명세 분석 | 미완료 | output/requirements.md | | 입력: intents/, 가볍게 (D-025) |
-| 02 | 전체 설계 | 미완료 | output/DESIGN.md | | M1~M5 전체, 상세도 등급 (D-024). 실제 데이터 폴더 이름을 정하면 .gitignore와 읽기 차단 규칙에 추가 (D-029) |
+| 02 | 전체 설계 | 미완료 | output/DESIGN.md | | M0~M5 전체, 상세도 등급 (D-024·D-030). 실제 데이터 폴더 이름을 정하면 .gitignore와 읽기 차단 규칙에 추가 (D-029) |
 
 ## 미해결 질문
 | ID | 질문 | 막히는 것 |
