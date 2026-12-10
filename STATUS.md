@@ -17,8 +17,8 @@ PROJECT_RULES.md §4의 '파일 지도'를 본다.
 ## 현재 위치
 '현재 위치'는 덮어쓴다. 지난 경과를 여기에 쌓지 않는다(연혁은 git log).
 - 갱신: 2026-12-10
-- 현재 단계: 준비
-- 다음 행동: intents/00-holosapiens.md 인터뷰를 시작한다(PROJECT_RULES §3 절차). 사용자가 승인한 초안을 커밋하면 끝난다. (LOOP 불러오기 확인과 첫 push는 끝남)
+- 현재 단계: 00 intent 작성
+- 다음 행동: intents/M1-text-assistant.md 인터뷰를 시작한다(PROJECT_RULES §3 절차). 00에서 넘긴 '기억 보기·지우기', 'API 비용 기록(P-002)', '깊게 배울 기술 배정(P-001)'을 포함한다. 사용자가 승인한 초안을 커밋하면 끝난다.
 - 차단 요인: 없음
 - 재개 시 읽을 것: 없음 (이 '다음 행동'만 따른다). 인터뷰를 시작할 때 PROJECT_RULES.md §3
 
@@ -27,8 +27,8 @@ PROJECT_RULES.md §4의 '파일 지도'를 본다.
 
 | 단계 | 이름 | 상태 | 산출물 | 완료 커밋 | 메모 |
 |---|---|---|---|---|---|
-| 준비 | 프로젝트 준비 | 진행중 | STATUS, CLAUDE, PROJECT_RULES, docs/DECISIONS, LEARNINGS, intents/_TEMPLATE | | |
-| 00 | intent 작성 (프로젝트 전용, D-004) | 미완료 | intents/*.md | | PROJECT_RULES §3 |
+| 준비 | 프로젝트 준비 | 완료 | STATUS, CLAUDE, PROJECT_RULES, docs/DECISIONS, LEARNINGS, intents/_TEMPLATE | 8765bfc | |
+| 00 | intent 작성 (프로젝트 전용, D-004) | 진행중 | intents/*.md | | PROJECT_RULES §3. 승인: 00 |
 | 01 | 명세 분석 | 미완료 | output/requirements.md | | 입력: intents/, 가볍게 (D-025) |
 | 02 | 전체 설계 | 미완료 | output/DESIGN.md | | M1~M5 전체, 상세도 등급 (D-024). 실제 데이터 폴더 이름을 정하면 .gitignore와 읽기 차단 규칙에 추가 (D-029) |
 
