@@ -4,6 +4,7 @@
 - 프로젝트: HoloSapiens (홀로그램 AI 컴패니언)
 - my-skills 버전: v0.6
 - 규모: L (마일스톤 M0~M5, 여러 달)
+- 완료 기준: M4 홀로그램 시연. M5는 그 뒤의 확장 (원본: intents/00-holosapiens.md §7)
 - 인원: 개인
 - 외부 영향: 있음 → modules/external-actions.md 적용 (배포, 메시지 전송, 스마트홈 제어가 생기는 단계부터)
 - 비밀정보: 있음 → modules/secrets.md 적용 (LLM·검색 API 키)
